@@ -113,7 +113,7 @@ ZSH_THEME="bureau"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(1password aliases ansible brew common-aliases copyfile copypath doctl dotenv emoji extract genpass gh git github history isodate iterm2 jsontools jump macos opentofu pep8 pip rsync screen ssh ssh-agent sublime sudo tailscale vi-mode virtualenv xcode)
+plugins=(1password aliases ansible brew common-aliases copyfile copypath doctl dotenv emoji extract genpass gh git history isodate iterm2 jsontools jump macos opentofu pep8 pip rsync screen ssh sublime sudo tailscale vi-mode virtualenv xcode)
 
 # ZSH Completions
 fpath+=${ZSH_CUSTOM:-${ZSH:-~/.oh-my-zsh}/custom}/plugins/zsh-completions/src
@@ -173,8 +173,8 @@ source $DOTFILES/sh/functions.sh
 source $DOTFILES/$OS/functions.sh
 
 ### LOAD GPG AGENT (FUNCTION)
-start_ssh_agent
-source "$HOME/.ssh/agent.env"
+# start_ssh_agent
+# source "$HOME/.ssh/agent.env"
 
 ### OPTIONS
 
