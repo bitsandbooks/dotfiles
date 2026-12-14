@@ -2,7 +2,7 @@
 
 export EDITOR=vim
 export LESS="--ignore-case --quit-if-one-screen --silent --squeeze-blank-lines --tabs=4"
-export PATH="/usr/local/bin:/opt/bin:/usr/bin:/bin:/usr/sbin:/sbin:$HOME/bin:$HOME/.local/bin:.:$PATH"
+export PATH=".:$HOME/bin:$HOME/.local/bin:/usr/local/bin:$HOME/.nix-profile/bin:/opt/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
 export PROJECTS="$HOME/projects"
 export VISUAL="$EDITOR"
 export VIM="$HOME/.dotfiles/vim"
