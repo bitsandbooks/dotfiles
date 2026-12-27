@@ -144,12 +144,12 @@ cask '1password' # password manager
 cask '1password-cli' # 1Password terminal tool
 cask 'appzapper' # uninstall apps more completely than just dragging them to the Trash
 cask 'arduino-ide' # IDE for the popular microcontroller family
-cask 'balenaetcher' # burn disk images to USB thumb drives
 cask 'bricklink-studio' # build, render and create LEGO instructions
 cask 'canva' # graphic design tool
 cask 'chromium' # web browser (Chrome minus Google)
 cask 'db-browser-for-sqlite' # browse SQLite databases
 cask 'discord' # chat and game
+cask 'etcher' # burn disk images to USB thumb drives
 cask 'firefox' # open source web browser
 cask 'gog-galaxy' # games platform
 cask 'google-chrome' # web browser that spies on your every move
@@ -190,6 +190,7 @@ cask 'quicklook-json' # Quick Look plugin for JSON files
 cask 'quicklook-video' # Quick Look plugin for video files
 cask 'raspberry-pi-imager' # Image writer for Raspberry Pi
 cask 'raycast' # Spotlight on steroids
+cask 'realvnc-connect-viewer' # connect to remote VNC sessions
 cask 'selfcontrol' # block sites using /etc/hosts and a timer
 cask 'sf-symbols' # Apple font extras
 cask 'shift' # separate work and personal accounts
@@ -208,7 +209,6 @@ cask 'virtualbox' # virtualization hypervisor app
 cask 'visual-studio-code' # text editor
 cask 'vivaldi' # web browser
 cask 'vlc' # VideoLan AV player
-cask 'vnc-viewer' # connect to remote VNC sessions
 cask 'wireshark-app' # network traffic monitoring app
 cask 'zed' # text edior
 cask 'zoom' # videoconferencing app
