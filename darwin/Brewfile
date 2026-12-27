@@ -1,7 +1,5 @@
 # taps
-tap 'dotenvx/brew' # import environment variables with ease
 tap 'hashicorp/tap' # hashicorp tools
-tap 'homebrew-ffmpeg/ffmpeg' # more full-featured ffmpeg than default formula
 
 # shell completions
 brew 'bash-completion'
@@ -22,9 +20,7 @@ brew 'btop' # system resource monitor for power users
 brew 'caddy' # web server
 brew 'cmatrix' # Matrix-like terminal waterfall
 brew 'coreutils' # GNU coreutils
-brew 'docker' # container tool (CLI only)
 brew 'doctl' # DigitalOcean terminal tool
-brew 'dotenvx/brew/dotenvx' # import environment variables with ease
 brew 'exercism' # code education service
 brew 'figlet' # Big ASCII words in terminal
 brew 'flac' # open source audio codec
@@ -33,7 +29,6 @@ brew 'git' # revision control tool
 brew 'go' # programming language
 brew 'hashicorp/tap/packer' # create custom 'golden images'
 brew 'highlight' # universal sourcecode to formatted text converter
-brew 'homebrew-ffmpeg/ffmpeg/ffmpeg' # Swiss Army knife for AV
 brew 'htop' # system resource monitor
 brew 'httm' # interactive, file-level Time Machine-like tool for ZFS/Btrfs
 brew 'hugo' # static site generator
@@ -51,14 +46,11 @@ brew 'mas' # App Store terminal tool
 brew 'md5sha1sum' # generate file hashes
 brew 'minicom' # terminal client for serial devices
 brew 'minio-mc' # CLI interface to MinIO object store
-brew 'mpv' # open-source media player
 brew 'mysql-client@8.0' # access MySQL/MariaDB databases
 brew 'nmap' # network tool
-brew 'openssh' # secure shell to remote systems
 brew 'opentofu' # open source infrastructure-as-code tool
 brew 'osxutils' # collection of macOS terminal tools
 brew 'pyenv' # manage Python versions and packages
-brew 'pygments' # syntax highlighter for source code and the shell (pygmentize augments oh-my-zsh)
 brew 'python@3.12' # programming language
 brew 'python-setuptools' # easily download, build, install and remove Python packages
 brew 'qrencode' # generate QR codes
@@ -141,12 +133,10 @@ cask 'font-ubuntu-nerd-font'
 
 # cask apps
 cask '1password' # password manager
-cask '1password-cli' # 1Password terminal tool
 cask 'appzapper' # uninstall apps more completely than just dragging them to the Trash
 cask 'arduino-ide' # IDE for the popular microcontroller family
 cask 'bricklink-studio' # build, render and create LEGO instructions
 cask 'canva' # graphic design tool
-cask 'chromium' # web browser (Chrome minus Google)
 cask 'db-browser-for-sqlite' # browse SQLite databases
 cask 'discord' # chat and game
 cask 'etcher' # burn disk images to USB thumb drives
@@ -171,25 +161,17 @@ cask 'mkvtoolnix-app' # Matroshka video file tool
 cask 'mullvad-browser' # web browser
 cask 'mullvad-vpn' # VPN provider
 cask 'musicbrainz-picard' # Music metadata app
-cask 'mysqlworkbench' # browse and manage MySQL/MariaDB databases
 cask 'namechanger' # bulk-rename app
 cask 'obs' # Open Broadcaster Software studio
 cask 'omnifocus' # task manager
-cask 'openscad' # CAD programming language and renderer
 cask 'plexamp' # audio player for Plex
 cask 'processing' # visualization programming language
 cask 'proton-mail' # secure email service
 cask 'prusaslicer' # 3D model slicing app
-cask 'qlcolorcode' # Quick Look plugin - renders source code with formatting
-cask 'qlcommonmark' # Quick Look plugin for Markdown files
 cask 'qlmarkdown' # Quick Look plugin for Markdown files
-cask 'qlstephen' # Quick Look plugin for plaintext files without an extension
-cask 'qlzipinfo' # Quick Look plugin for ZIP files
-cask 'quicklook-csv' # Quick Look plugin for CSV files
 cask 'quicklook-json' # Quick Look plugin for JSON files
 cask 'quicklook-video' # Quick Look plugin for video files
 cask 'raspberry-pi-imager' # Image writer for Raspberry Pi
-cask 'raycast' # Spotlight on steroids
 cask 'realvnc-connect-viewer' # connect to remote VNC sessions
 cask 'selfcontrol' # block sites using /etc/hosts and a timer
 cask 'sf-symbols' # Apple font extras
@@ -201,11 +183,8 @@ cask 'superduper' # backup app
 cask 'syncthing-app' # open source file sync tool
 cask 'tailscale-app' # virtual private network app
 cask 'tower' # Git GUI app
-cask 'transmission-remote-gui' # manage torrents on another machine
 cask 'transmit' # SFTP app
-cask 'ubiquiti-unifi-controller' # UniFi management app
 cask 'ultimaker-cura' # 3D model slicer
-cask 'virtualbox' # virtualization hypervisor app
 cask 'visual-studio-code' # text editor
 cask 'vivaldi' # web browser
 cask 'vlc' # VideoLan AV player
